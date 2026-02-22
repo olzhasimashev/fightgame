@@ -1,0 +1,17 @@
+#BlueJ class context
+comment0.target=ActionButton
+comment1.params=label
+comment1.target=ActionButton(java.lang.String)
+comment2.params=hover
+comment2.target=greenfoot.GreenfootImage\ createButtonImage(boolean)
+comment3.params=
+comment3.target=void\ act()
+comment4.params=w
+comment4.target=void\ setWorldReferences(RabbitWorld)
+comment5.params=w
+comment5.target=void\ setWorldReferencesShop(RabbitWorld)
+comment6.params=w
+comment6.target=void\ setWorldReferencesInventory(RabbitWorld)
+comment7.params=
+comment7.target=void\ updateImage()
+numComments=8

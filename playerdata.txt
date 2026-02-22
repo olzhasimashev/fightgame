@@ -1,0 +1,7 @@
+coins:301.5
+hero:panda
+enemy:tiger
+skin:enemy_cat
+skin:enemy_tiger
+skin:hero_bunny
+skin:hero_panda

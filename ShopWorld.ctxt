@@ -1,0 +1,13 @@
+#BlueJ class context
+comment0.target=ShopWorld
+comment1.params=world
+comment1.target=ShopWorld(RabbitWorld)
+comment2.params=
+comment2.target=void\ act()
+comment3.params=
+comment3.target=void\ buySkin()
+comment4.params=
+comment4.target=void\ updateDisplay()
+comment5.params=display\ text\ x\ y\ w\ h\ active\ color
+comment5.target=void\ drawTab(greenfoot.GreenfootImage,\ java.lang.String,\ int,\ int,\ int,\ int,\ boolean,\ greenfoot.Color)
+numComments=6

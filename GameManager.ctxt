@@ -1,0 +1,7 @@
+#BlueJ class context
+comment0.target=GameManager
+comment1.params=w
+comment1.target=void\ setWorldReferences(RabbitWorld)
+comment2.params=
+comment2.target=void\ act()
+numComments=3

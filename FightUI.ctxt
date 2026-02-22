@@ -1,0 +1,9 @@
+#BlueJ class context
+comment0.target=FightUI
+comment1.params=
+comment1.target=FightUI()
+comment2.params=p\ e\ mode\ n1\ n2\ input\ time
+comment2.target=void\ update(int,\ int,\ java.lang.String,\ int,\ int,\ java.lang.String,\ int)
+comment3.params=win\ reward
+comment3.target=void\ showResult(boolean,\ double)
+numComments=4

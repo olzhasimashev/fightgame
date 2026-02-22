@@ -1,0 +1,17 @@
+#BlueJ class context
+comment0.target=EnemyCat
+comment1.params=
+comment1.target=EnemyCat()
+comment2.params=skinFolder
+comment2.target=void\ loadSkin(java.lang.String)
+comment3.params=filename
+comment3.target=greenfoot.GreenfootImage\ loadScaleAndMirror(java.lang.String)
+comment4.params=
+comment4.target=void\ act()
+comment5.params=
+comment5.target=void\ animate()
+comment6.params=
+comment6.target=void\ playAttack()
+comment7.params=
+comment7.target=void\ playHurt()
+numComments=8

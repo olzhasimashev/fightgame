@@ -1,0 +1,9 @@
+#BlueJ class context
+comment0.target=DatabaseManager
+comment1.params=
+comment1.target=void\ initDB()
+comment2.params=amount
+comment2.target=void\ saveCarrots(double)
+comment3.params=
+comment3.target=double\ loadCarrots()
+numComments=4

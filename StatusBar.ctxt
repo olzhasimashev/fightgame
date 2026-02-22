@@ -1,0 +1,7 @@
+#BlueJ class context
+comment0.target=StatusBar
+comment1.params=val
+comment1.target=StatusBar(double)
+comment2.params=val
+comment2.target=void\ updateValue(double)
+numComments=3

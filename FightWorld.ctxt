@@ -1,0 +1,27 @@
+#BlueJ class context
+comment0.target=FightWorld
+comment1.params=world
+comment1.target=FightWorld(RabbitWorld)
+comment10.params=good
+comment10.target=void\ process(boolean)
+comment11.params=
+comment11.target=void\ updateUI()
+comment12.params=win
+comment12.target=void\ end(boolean)
+comment2.params=
+comment2.target=void\ showDifficultyMenu()
+comment3.params=
+comment3.target=void\ act()
+comment4.params=
+comment4.target=void\ handleDifficultyInput()
+comment5.params=
+comment5.target=void\ handleGameOverInput()
+comment6.params=
+comment6.target=void\ startFight()
+comment7.params=
+comment7.target=void\ handleMathInput()
+comment8.params=
+comment8.target=void\ generate()
+comment9.params=
+comment9.target=void\ checkAnswer()
+numComments=13
